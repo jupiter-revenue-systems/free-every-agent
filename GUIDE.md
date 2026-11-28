@@ -138,7 +138,7 @@ An agent is a chat with one job, a list of what it can touch, and a rule for whe
 
 **Do it yourself.** Build Your AI Org Chart next. It's free, and it shows which of these agents fit your business and where to start. https://ekaistone.com/training
 
-**With me.** A Strategy Call is $750 for 60 minutes with me, and we can use it to plan how AI builds and runs your business. https://ekaistone.com/strategy-session
+**With me.** A Strategy Session is $750 for 60 minutes with me, and we can use it to plan how AI builds and runs your business. https://ekaistone.com/strategy-session
 
 **Done for you.** The Seven Star Build, from $15,000, is your whole revenue system merged and run by agents, by my own hands. It starts with the $150 Discovery Call. https://ekaistone.com/seven-star
 
